@@ -1,0 +1,25 @@
+{
+  "name": "audit-fn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "pnpm --parallel --filter './apps/*' dev",
+    "dev:api": "pnpm --filter @auditfn/api dev",
+    "dev:web": "pnpm --filter @auditfn/web dev",
+    "build": "pnpm --filter './packages/*' build && pnpm --filter './apps/*' build",
+    "typecheck": "pnpm --recursive typecheck"
+  },
+  "devDependencies": {
+    "typescript": "~5.4.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "typescript": "~5.4.5"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
